@@ -1,0 +1,35 @@
+.sb-stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sb-card {
+  width: min(420px, 92vw);
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(28, 22, 12, 0.95), var(--sb-panel-bg));
+  border: 1.5px solid var(--sb-border);
+  color: var(--sb-text);
+}
+
+.sb-card-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 16px;
+  color: var(--sb-gold-light);
+  margin-bottom: 10px;
+  letter-spacing: 0.06em;
+}
+
+.sb-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}

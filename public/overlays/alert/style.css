@@ -1,0 +1,72 @@
+.sb-stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sb-thanks-king {
+  width: min(760px, 92vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: sbAlertIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sb-thanks-king.is-hiding {
+  animation: sbAlertOut 0.4s ease-in forwards;
+}
+
+.sb-banner-box {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  filter: drop-shadow(0 0 24px rgba(229, 181, 73, 0.35));
+}
+
+.sb-banner-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 68%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 68%, transparent 100%);
+}
+
+.sb-donor-panel {
+  margin-top: -28px;
+  z-index: 2;
+  min-width: 300px;
+  max-width: 92%;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(28, 22, 12, 0.96), var(--sb-panel-bg));
+  border: 1.5px solid var(--sb-border);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65), inset 0 0 14px rgba(255, 220, 120, 0.2);
+  text-align: center;
+}
+
+.sb-donor-name {
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 900;
+  font-size: clamp(18px, 3vw, 28px);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sb-gold-light);
+}
+
+.sb-donor-amount {
+  margin-top: 2px;
+  font-size: clamp(13px, 1.8vw, 16px);
+  font-weight: 800;
+  color: #ffe8a3;
+}
+
+.sb-donor-message {
+  margin-top: 6px;
+  font-size: clamp(13px, 1.9vw, 16px);
+  font-weight: 600;
+  color: var(--sb-text);
+  word-break: break-word;
+}

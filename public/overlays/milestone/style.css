@@ -1,0 +1,50 @@
+.sb-stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sb-milestone {
+  width: min(540px, 92vw);
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(30, 24, 13, 0.95), var(--sb-panel-bg));
+  border: 1.5px solid var(--sb-border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  color: var(--sb-text);
+  animation: sbAlertIn 0.45s ease both;
+}
+
+.sb-milestone-header,
+.sb-milestone-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.sb-milestone-title {
+  font-family: 'Cinzel', Georgia, serif;
+  letter-spacing: 0.08em;
+  color: var(--sb-gold-light);
+}
+
+.sb-milestone-track {
+  margin: 10px 0 8px;
+  height: 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  border: 1px solid rgba(229, 181, 73, 0.35);
+}
+
+.sb-milestone-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sb-gold-dark), var(--sb-gold-main), var(--sb-gold-light));
+  box-shadow: 0 0 16px rgba(229, 181, 73, 0.55);
+  transition: width 0.5s ease;
+}

@@ -1,0 +1,33 @@
+/* Shared Theme - MALZDESIGN / SociaBuzz Royal Gold */
+:root {
+  --sb-gold-light: #fff3b0;
+  --sb-gold-main: #e5b549;
+  --sb-gold-dark: #8c5a14;
+  --sb-panel-bg: rgba(14, 12, 9, 0.92);
+  --sb-border: rgba(229, 181, 73, 0.75);
+  --sb-text: #f6f3ea;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+@keyframes sbAlertIn {
+  0% { opacity: 0; transform: translateY(24px) scale(0.94); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes sbAlertOut {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-16px) scale(0.97); }
+}
